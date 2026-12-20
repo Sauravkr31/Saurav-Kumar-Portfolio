@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Saurav Kumar | Mechatronics &amp; Automation, NIT Patna</title>
+<meta name="description" content="Portfolio of Saurav Kumar, first-year B.Tech Mechatronics and Automation student at NIT Patna, building AI automation projects.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#050b1a;--card:#0a1429;--card2:#0e1a35;--line:#18274a;--text:#eaf1ff;--muted:#8b9bbd;--cy:#2bd1ff;--cy2:#1b9bd1;--font:"Sora","Segoe UI",system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font-family:var(--font);background:var(--bg);color:var(--text);line-height:1.6;font-size:15px;overflow-x:hidden;
+background-image:radial-gradient(700px 420px at 90% -5%,rgba(43,209,255,.14),transparent 70%),radial-gradient(600px 400px at 0% 100%,rgba(43,209,255,.07),transparent 70%);background-attachment:fixed}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--cy);outline-offset:3px}
+.page{max-width:1120px;margin:0 auto;padding:24px 20px 40px;display:grid;grid-template-columns:260px 1fr;gap:20px;align-items:start}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px}
+h1,h2,h3{line-height:1.15}
+h2{font-size:1.5rem;font-weight:700;margin-bottom:6px}
+.sub{color:var(--muted);margin-bottom:20px;font-size:.93rem}
+.muted{color:var(--muted)}
+
+/* sidebar */
+aside{position:sticky;top:24px;display:grid;gap:14px}
+.me{text-align:center}
+.me img{width:92px;height:92px;border-radius:50%;object-fit:cover;border:3px solid var(--cy);display:block;margin:0 auto 12px}
+.me h2{font-size:1.1rem;margin:0}
+.me .r{color:var(--muted);font-size:.82rem;margin-top:2px}
+.pill{display:inline-block;padding:8px 16px;border-radius:999px;font-size:.82rem;font-weight:600;text-decoration:none;border:1px solid var(--cy);transition:background .15s,color .15s}
+.pill.fill{background:var(--cy);color:#04101f}
+.pill.fill:hover{background:#6fe0ff}
+.pill:not(.fill):hover{background:rgba(43,209,255,.14)}
+.acts{display:flex;gap:8px;justify-content:center;margin-top:14px;flex-wrap:wrap}
+.menu{list-style:none;display:grid;gap:4px;padding:12px}
+.menu a{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:12px;text-decoration:none;color:var(--muted);font-size:.9rem;transition:background .15s,color .15s}
+.menu a::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--line);transition:background .15s}
+.menu a:hover{background:var(--card2);color:var(--text)}
+.menu a:hover::before{background:var(--cy)}
+.topnav{display:none}
+
+main{display:grid;gap:20px;min-width:0}
+
+/* hero */
+.hero{display:grid;grid-template-columns:1.15fr 1fr;gap:24px;align-items:center;padding:0;overflow:hidden;background:linear-gradient(135deg,#0a1429 55%,#0d2447)}
+.hero .tx{padding:36px 0 36px 32px}
+.hey{color:var(--muted);font-size:.9rem}
+.hero h1{font-size:clamp(2.1rem,5.2vw,3.3rem);font-weight:800;letter-spacing:-.02em;margin:6px 0 12px}
+.role{color:var(--cy);font-weight:600;min-height:1.6em}
+.role::after{content:"";display:inline-block;width:2px;height:1em;background:var(--cy);margin-left:3px;vertical-align:-2px;animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 22px}
+.tag{padding:4px 12px;border-radius:999px;background:rgba(43,209,255,.1);border:1px solid var(--line);font-size:.78rem;color:var(--muted)}
+.hero .ph{align-self:stretch;position:relative;min-height:300px}
+.hero .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 20%;mask-image:linear-gradient(90deg,transparent,#000 35%);-webkit-mask-image:linear-gradient(90deg,transparent,#000 35%)}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.stat{padding:20px 16px;text-align:center;background:var(--card);border:1px solid var(--line);border-radius:18px}
+.stat b{display:block;font-size:1.9rem;font-weight:800;color:var(--cy);line-height:1.1}
+.stat span{color:var(--muted);font-size:.78rem}
+
+/* grids */
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.cols>.card{min-width:0}
+.about p+p{margin-top:12px}
+
+.tools{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.tool{display:flex;align-items:center;gap:12px;padding:14px;background:var(--card2);border:1px solid var(--line);border-radius:14px}
+.tool i{font-style:normal;flex:none;width:38px;height:38px;border-radius:10px;display:grid;place-items:center;background:rgba(43,209,255,.12);color:var(--cy);font-weight:700;font-size:.8rem}
+.tool b{display:block;font-size:.88rem;font-weight:600}
+.tool span{font-size:.74rem;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chip{padding:5px 12px;border-radius:999px;border:1px solid var(--line);background:var(--card2);font-size:.82rem}
+.lbl{font-weight:600;font-size:.9rem;margin-top:18px}
+
+.tl{list-style:none;border-left:2px solid var(--line);margin-left:6px}
+.tl li{position:relative;padding:0 0 22px 22px}
+.tl li:last-child{padding-bottom:0}
+.tl li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--cy)}
+.tl h3{font-size:.98rem}
+.tl .yr{color:var(--cy);font-size:.8rem}
+.tl p{color:var(--muted);font-size:.86rem}
+
+/* projects accordion */
+.row{border:1px solid var(--line);border-radius:16px;background:var(--card2);margin-bottom:12px;overflow:hidden}
+.row summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:14px;padding:16px 18px}
+.row summary::-webkit-details-marker{display:none}
+.row .n{color:var(--muted);font-size:.78rem}
+.row .t{flex:1;font-weight:600}
+.row .st{font-size:.72rem;padding:3px 10px;border-radius:999px;background:rgba(43,209,255,.12);color:var(--cy);white-space:nowrap}
+.row .go{flex:none;width:34px;height:34px;border-radius:50%;border:1px solid var(--cy);display:grid;place-items:center;color:var(--cy);transition:transform .25s,background .2s}
+.row[open] .go{transform:rotate(90deg);background:var(--cy);color:#04101f}
+.row .body{padding:0 18px 20px}
+.flow{display:flex;align-items:stretch;margin:16px 0}
+.node{flex:1;padding:12px 8px;text-align:center;background:var(--bg);border:1px solid var(--line);border-radius:12px;font-size:.78rem;color:var(--muted)}
+.node b{display:block;color:var(--text);font-size:.85rem}
+.node.ai{border-color:var(--cy)}
+.arr{align-self:center;flex:none;width:28px;height:2px;background:var(--line);position:relative;overflow:hidden}
+.arr::after{content:"";position:absolute;top:-2px;left:-8px;width:8px;height:6px;border-radius:3px;background:var(--cy);animation:pk 2s linear infinite}
+@keyframes pk{to{left:100%}}
+.feat{list-style:none;display:grid;gap:6px;margin:6px 0 12px}
+.feat li{padding-left:18px;position:relative;color:var(--muted);font-size:.88rem}
+.feat li::before{content:"";position:absolute;left:0;top:.65em;width:9px;height:2px;background:var(--cy)}
+.feat b{color:var(--text);font-weight:600}
+
+/* contact */
+.contact ul{list-style:none;display:grid;gap:10px;margin-top:6px}
+.contact li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.contact li span:first-child{color:var(--muted)}
+.contact a{color:var(--cy);word-break:break-all;text-decoration:none}
+.contact a:hover{text-decoration:underline}
+
+footer{padding:8px 4px 0;color:var(--muted);font-size:.82rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px}
+footer a{text-decoration:none;margin-left:14px}
+footer a:hover{color:var(--cy)}
+
+@media (max-width:900px){
+  .page{grid-template-columns:1fr;padding-top:0}
+  aside{position:static}
+  aside .menu{display:none}
+  .topnav{display:block;position:sticky;top:0;z-index:10;margin:0 -20px 16px;padding:calc(env(safe-area-inset-top,0px) + 10px) 20px 10px;background:rgba(5,11,26,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);overflow-x:auto;scrollbar-width:none}
+  .topnav::-webkit-scrollbar{display:none}
+  .topnav ul{display:flex;gap:6px;list-style:none;width:max-content}
+  .topnav a{display:block;padding:7px 14px;border-radius:999px;border:1px solid var(--line);text-decoration:none;font-size:.82rem;color:var(--muted);white-space:nowrap}
+  .topnav a:hover{color:var(--text);border-color:var(--cy)}
+  .page>.topnav{grid-column:1}
+}
+@media (max-width:700px){
+  .hero{grid-template-columns:1fr}
+  .hero .tx{padding:28px 24px 8px}
+  .hero .ph{min-height:260px}
+  .hero .ph img{mask-image:linear-gradient(0deg,#000 70%,transparent);-webkit-mask-image:linear-gradient(0deg,#000 70%,transparent);object-position:center 15%}
+  .stats{grid-template-columns:1fr 1fr}
+  .cols{grid-template-columns:1fr}
+  .flow{flex-direction:column}
+  .arr{width:2px;height:22px}
+  .arr::after{top:-8px;left:-2px;width:6px;height:8px;animation-name:pv}
+  @keyframes pv{to{top:100%}}
+  .row summary{flex-wrap:wrap;gap:8px 12px}
+  .row .t{flex-basis:60%}
+  footer a{margin:0 14px 0 0}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="page">
+
+<nav class="topnav" aria-label="Main">
+  <ul><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#education">Education</a></li><li><a href="#projects">Projects</a></li><li><a href="#stack">Tech Stack</a></li><li><a href="#contact">Contact</a></li></ul>
+</nav>
+
+<aside>
+  <div class="card me">
+    <img src="photo.jpeg" alt="Saurav Kumar" width="92" height="92">
+    <h2>Saurav Kumar</h2>
+    <p class="r">B.Tech Mechatronics &amp; Automation</p>
+    <div class="acts">
+      <a class="pill fill" href="#contact">Hire me</a>
+      <a class="pill" href="https://www.linkedin.com/in/saurav-kumar-4b1049445" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    </div>
+  </div>
+  <nav class="card menu" aria-label="Sections">
+    <ul style="list-style:none;display:grid;gap:4px">
+      <li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#education">Education</a></li><li><a href="#projects">Projects</a></li><li><a href="#stack">Tech Stack</a></li><li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</aside>
+
+<main>
+  <section class="card hero" id="home">
+    <div class="tx">
+      <p class="hey">Hey there, I'm</p>
+      <h1>Saurav Kumar</h1>
+      <p class="role" id="role" aria-label="Mechatronics and Automation student">Mechatronics &amp; Automation student</p>
+      <div class="tags"><span class="tag">NIT Patna</span><span class="tag">Python</span><span class="tag">Electronics</span><span class="tag">AI automation</span></div>
+      <div class="acts" style="justify-content:flex-start;margin:0">
+        <a class="pill fill" href="#projects">See projects</a>
+        <a class="pill" href="#contact">Contact me</a>
+      </div>
+    </div>
+    <div class="ph"><img src="photo.jpeg" alt="Portrait of Saurav Kumar"></div>
+  </section>
+
+  <div class="stats" aria-label="Highlights">
+    <div class="stat"><b>94.2%</b><span>Class X</span></div>
+    <div class="stat"><b>89.8%</b><span>Class XII</span></div>
+    <div class="stat"><b>2</b><span>AI projects planned</span></div>
+    <div class="stat"><b>2030</b><span>B.Tech graduation</span></div>
+  </div>
+
+  <div class="cols">
+    <section class="card about" id="about">
+      <h2>About me</h2>
+      <p class="sub">Biography</p>
+      <p>I am a B.Tech Mechatronics and Automation Engineering student at the National Institute of Technology Patna, with a strong interest in technology and core electronics.</p>
+      <p class="muted">I like to understand a system from the circuit up, and I am building the programming skills to automate it with AI.</p>
+      <p class="lbl">Soft skills</p>
+      <div class="chips"><span class="chip">Communication</span><span class="chip">Leadership</span><span class="chip">Teamwork</span><span class="chip">Public speaking</span><span class="chip">Critical thinking</span></div>
+      <p class="lbl">Languages</p>
+      <div class="chips"><span class="chip">English</span><span class="chip">Hindi</span></div>
+    </section>
+
+    <section class="card" id="education">
+      <h2>Education</h2>
+      <p class="sub">My academic journey</p>
+      <ol class="tl">
+        <li><h3>B.Tech, Mechatronics &amp; Automation</h3><p class="yr">2026 – 2030</p><p>NIT Patna · currently in the first year</p></li>
+        <li><h3>Secondary &amp; Senior Secondary</h3><p class="yr">2023 – 2026</p><p>Class X: 94.2% · Class XII: 89.8%</p></li>
+      </ol>
+    </section>
+  </div>
+
+  <section class="card" id="projects">
+    <h2>Projects</h2>
+    <p class="sub">Two AI automation tools I plan to build next. Both deliver straight to WhatsApp. Tap a project to open it.</p>
+
+    <details class="row" open>
+      <summary><span class="n">[001]</span><span class="t">AI Automated Attendance Report</span><span class="st">Upcoming</span><span class="go" aria-hidden="true">›</span></summary>
+      <div class="body">
+        <p class="muted">For coaching centres and schools. Attendance goes in, and parents get a clear present or absent message on WhatsApp without anyone typing it.</p>
+        <div class="flow" role="img" aria-label="Attendance records flow to AI, which sends a WhatsApp message to parents">
+          <div class="node"><b>Attendance</b>Student records</div><div class="arr"></div>
+          <div class="node ai"><b>AI</b>Writes message</div><div class="arr"></div>
+          <div class="node"><b>WhatsApp</b>Sent to parents</div>
+        </div>
+        <div class="chips"><span class="chip">Python</span><span class="chip">REST API</span><span class="chip">Automation</span></div>
+      </div>
+    </details>
+
+    <details class="row">
+      <summary><span class="n">[002]</span><span class="t">AI Automated News</span><span class="st">Upcoming</span><span class="go" aria-hidden="true">›</span></summary>
+      <div class="body">
+        <p class="muted">A daily digest of the most important newspaper stories, condensed into short abstracts and sent on WhatsApp at a fixed time every day.</p>
+        <div class="flow" role="img" aria-label="Newspaper stories flow to AI, which sends a daily summary to WhatsApp">
+          <div class="node"><b>Newspapers</b>Top stories</div><div class="arr"></div>
+          <div class="node ai"><b>AI</b>Summarises</div><div class="arr"></div>
+          <div class="node"><b>WhatsApp</b>Daily, fixed time</div>
+        </div>
+        <ul class="feat">
+          <li><b>Elaborate on demand:</b> expands any story you pick</li>
+          <li><b>Interest-wise:</b> sends each topic separately</li>
+          <li><b>State-wise:</b> news for your chosen state</li>
+        </ul>
+        <div class="chips"><span class="chip">Python</span><span class="chip">REST API</span><span class="chip">Automation</span></div>
+      </div>
+    </details>
+  </section>
+
+  <section class="card" id="stack">
+    <h2>Tech stack</h2>
+    <p class="sub">My toolkit today, and what I am learning next.</p>
+    <div class="tools">
+      <div class="tool"><i>Py</i><div><b>Python</b><span>Basic, learning</span></div></div>
+      <div class="tool"><i>El</i><div><b>Electronics</b><span>Core subject</span></div></div>
+      <div class="tool"><i>Git</i><div><b>Git &amp; GitHub</b><span>Version control</span></div></div>
+      <div class="tool"><i>API</i><div><b>REST API &amp; JSON</b><span>Learning next</span></div></div>
+    </div>
+    <p class="lbl">Also using</p>
+    <div class="chips"><span class="chip">HTML &amp; CSS</span><span class="chip">Vercel</span><span class="chip">AI code editors</span><span class="chip">Automation</span></div>
+  </section>
+
+  <section class="card contact" id="contact">
+    <h2>Let's connect</h2>
+    <p class="sub">Open to collaborations, projects and internships.</p>
+    <ul>
+      <li><span>Email</span><a href="mailto:sauravkj.ug26.mae@nitp.ac.in">sauravkj.ug26.mae@nitp.ac.in</a></li>
+      <li><span>Phone</span><a href="tel:+918434601999">+91 84346 01999</a></li>
+      <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/saurav-kumar-4b1049445" target="_blank" rel="noopener noreferrer">linkedin.com/in/saurav-kumar-4b1049445</a></li>
+      <li><span>Location</span><span>NIT Patna, Bihar, India</span></li>
+    </ul>
+  </section>
+
+  <footer>
+    <span>© 2026 Saurav Kumar</span>
+    <span><a href="#home">Home</a><a href="#about">About</a><a href="#projects">Projects</a><a href="#contact">Contact</a><a href="https://www.linkedin.com/in/saurav-kumar-4b1049445" target="_blank" rel="noopener noreferrer">LinkedIn</a></span>
+  </footer>
+</main>
+</div>
+<script>
+(function(){
+  var el=document.getElementById('role');
+  if(!el||window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  var words=['Mechatronics & Automation student','Python learner','Future AI automation builder'],w=0,c=words[0].length,del=true;
+  function tick(){
+    if(del){c--;if(c<=0){del=false;w=(w+1)%words.length;}}
+    else{c++;if(c>=words[w].length){del=true;el.textContent=words[w];return setTimeout(tick,1800);}}
+    el.textContent=words[w].slice(0,Math.max(c,0));
+    setTimeout(tick,del?35:65);
+  }
+  setTimeout(tick,1800);
+})();
+</script>
+</body>
+</html>
